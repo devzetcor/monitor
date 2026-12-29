@@ -23,7 +23,7 @@ jobs:
           java-version: '17'
 
       - name: Descargar dependencias en carpeta librerias
-        run: mvn dependency:copy-dependencies -DoutputDirectory=librerias
+        run: mvn dependency:copy-dependencies -DdescargarDependencias -DoutputDirectory=librerias
 
       - name: Guardar cambios en el repositorio
         run: |
